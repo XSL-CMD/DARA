@@ -1,0 +1,6 @@
+# Track only the files in the interface preview.
+*
+!/.gitignore
+!/README.md
+!/dara/
+!/dara/interfaces.pyi
