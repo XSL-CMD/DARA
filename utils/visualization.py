@@ -1,5 +1,3 @@
-"""Render anomaly scores as an RGB heatmap for visual inspection."""
-
 import numpy as np
 from numpy.typing import ArrayLike
 from PIL import Image

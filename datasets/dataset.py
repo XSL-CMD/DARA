@@ -1,5 +1,3 @@
-"""Read inspection images from a directory tree."""
-
 from pathlib import Path
 
 from PIL import Image

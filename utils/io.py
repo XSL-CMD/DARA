@@ -1,5 +1,3 @@
-"""Read and write UTF-8 JSON metadata."""
-
 import json
 from pathlib import Path
 

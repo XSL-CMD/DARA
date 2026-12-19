@@ -1,5 +1,3 @@
-"""Binary classification metrics for image scores or aligned pixel maps."""
-
 import numpy as np
 from numpy.typing import ArrayLike
 from sklearn.metrics import precision_recall_curve, roc_auc_score

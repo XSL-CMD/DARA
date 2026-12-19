@@ -1,5 +1,3 @@
-"""Utilities for working with inspection images and anomaly scores."""
-
 import random
 
 import numpy as np

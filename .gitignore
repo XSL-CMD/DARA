@@ -1,4 +1,3 @@
-# Only publish the documented utilities and interface.
 *
 !/.gitignore
 !/README.md

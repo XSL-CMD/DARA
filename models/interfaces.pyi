@@ -1,5 +1,3 @@
-"""Single-image prediction and output metadata for DARA."""
-
 from typing import Protocol, TypedDict
 
 from numpy import float32
