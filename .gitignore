@@ -1,6 +1,16 @@
-# Track only the files in the interface preview.
+# Only publish the documented utilities and interface.
 *
 !/.gitignore
 !/README.md
-!/dara/
-!/dara/interfaces.pyi
+!/requirements.txt
+!/datasets/
+!/datasets/__init__.py
+!/datasets/dataset.py
+!/models/
+!/models/__init__.py
+!/models/interfaces.pyi
+!/utils/
+!/utils/__init__.py
+!/utils/io.py
+!/utils/metrics.py
+!/utils/visualization.py
